@@ -134,6 +134,6 @@ After entering the books, scan the barcode of the books on this interface again,
   推荐使用宝塔面板部署（https://bt.cn/ ）
 
 * 三、修改配置
-  需修改文件： api_proxy.php - 改为自己的API</br>
+  需修改文件：</br> api_proxy.php - 改为自己的API</br>
               config.php - 改为自己的数据库账号</br>
               send_reminder.php、send_reminder_single.php - 改为自己的短信接口
