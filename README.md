@@ -4,20 +4,23 @@
 The library management system is a library management system for small-scale scenarios (such as home libraries), which can use Tencent Cloud's SMS interface ( self-developed) to push messages.
 图书馆管理系统是一个适用于小型场景（如家庭图书馆）的图书馆管理系统，可以使用腾讯云的短信接口或其他接口（需要二开）进行消息推送
 
-# 功能
-内置五大模块  “录入书本”、“借书”、“还书”、“书本查询”、“借书记录”  
+# 功能 Features
+内置五大模块  “录入书本”、“借书”、“还书”、“书本查询”、“借书记录”  </br>
+Built-in five modules: "Book Entry", "Borrowing Books", "Returning Books", "Book Inquiry, "Borrowing Records"
 
 <img width="1564" height="822" alt="image" src="https://github.com/user-attachments/assets/de0086ff-5cd6-4dd1-bb20-bb4a13d44d13" />
 
 
-## 功能一：录入书本
-在配置好api后，可通过输入书本的ISBN码（条码）进行查阅，系统会自动将书本信息列出
+## 功能一：录入书本 Function one: Enter books
+在配置好api后，可通过输入书本的ISBN码（条码）进行查阅，系统会自动将书本信息列出</br>
+After configuring the api, you can search by entering the ISBN code (barcode) of the book, and the system will list the book information.
 
 <img width="1043" height="758" alt="image" src="https://github.com/user-attachments/assets/e6b7c74d-8364-4dd0-94f9-10978944a878" />
 
 
-## 功能二：借书
-录入书本后，在该界面再次扫描书本条形码，填入借阅人信息，即可完成借阅
+## 功能二：借书 Function two: Borrow books
+录入书本后，在该界面再次扫描书本条形码，填入借阅人信息，即可完成借阅</br>
+After entering the books, scan the barcode of the books on this interface again, fill in the information of the borrower and the borrowing can be completed.
 
 <img width="945" height="885" alt="image" src="https://github.com/user-attachments/assets/575b714b-2c22-47da-ad2a-5c98f348e550" />
 
@@ -125,5 +128,12 @@ The library management system is a library management system for small-scale sce
   ```
 * 二、下载源码
   ``` bash
-  
-  
+  git clone https://github.com/xuzhouyongye/Library-management-system.git
+  ```
+
+  推荐使用宝塔面板部署（https://bt.cn/ ）
+
+* 三、修改配置
+  需修改文件： api_proxy.php - 改为自己的API
+              config.php - 改为自己的数据库账号
+              send_reminder.php、send_reminder_single.php - 改为自己的短信接口
