@@ -130,6 +130,10 @@ After entering the books, scan the barcode of the books on this interface again,
   ``` bash
   git clone https://github.com/xuzhouyongye/Library-management-system.git
   ```
+  安装腾讯云短信SDK（或自己开发）
+  ``` bash
+  composer require tencentcloud/tencentcloud - sdk - php
+  ```
 
   推荐使用宝塔面板部署（https://bt.cn/ ）
 
